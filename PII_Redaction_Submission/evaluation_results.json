@@ -1,0 +1,437 @@
+{
+  "evaluation_cases": 27,
+  "positive_cases": 24,
+  "negative_cases": 3,
+  "expected_pii_spans": 62,
+  "predicted_pii_spans": 62,
+  "tp": 62,
+  "fp": 0,
+  "fn": 0,
+  "accuracy_case_level": 1.0,
+  "precision_span_count": 1.0,
+  "recall_span_count": 1.0,
+  "f1_span_count": 1.0,
+  "per_type": {
+    "aadhaar": {
+      "gold": 1,
+      "predicted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "address": {
+      "gold": 7,
+      "predicted": 7,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "company": {
+      "gold": 5,
+      "predicted": 5,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "credit_card": {
+      "gold": 1,
+      "predicted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "dob": {
+      "gold": 3,
+      "predicted": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "email": {
+      "gold": 9,
+      "predicted": 9,
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "ip": {
+      "gold": 1,
+      "predicted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "name": {
+      "gold": 25,
+      "predicted": 25,
+      "tp": 25,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "pan": {
+      "gold": 1,
+      "predicted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "phone": {
+      "gold": 8,
+      "predicted": 8,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "ssn": {
+      "gold": 1,
+      "predicted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "cases": [
+    {
+      "case": "source_contact",
+      "gold": {
+        "name": 1,
+        "phone": 1,
+        "email": 1
+      },
+      "predicted": {
+        "email": 1,
+        "phone": 1,
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_company_address",
+      "gold": {
+        "company": 1,
+        "address": 1
+      },
+      "predicted": {
+        "address": 1,
+        "company": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_promoters",
+      "gold": {
+        "name": 5
+      },
+      "predicted": {
+        "name": 5
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_brlm",
+      "gold": {
+        "company": 1,
+        "name": 2,
+        "email": 1
+      },
+      "predicted": {
+        "email": 1,
+        "company": 1,
+        "name": 2
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_board",
+      "gold": {
+        "name": 1,
+        "address": 1
+      },
+      "predicted": {
+        "address": 1,
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_auditor",
+      "gold": {
+        "company": 1,
+        "email": 1,
+        "phone": 1
+      },
+      "predicted": {
+        "email": 1,
+        "phone": 1,
+        "company": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_bank",
+      "gold": {
+        "company": 1,
+        "phone": 1,
+        "name": 1,
+        "email": 1
+      },
+      "predicted": {
+        "email": 1,
+        "phone": 1,
+        "company": 1,
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_registrar",
+      "gold": {
+        "company": 1,
+        "name": 1,
+        "phone": 1,
+        "email": 1
+      },
+      "predicted": {
+        "email": 1,
+        "phone": 1,
+        "company": 1,
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_kmp",
+      "gold": {
+        "name": 2
+      },
+      "predicted": {
+        "name": 2
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_engineer",
+      "gold": {
+        "name": 1
+      },
+      "predicted": {
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_contact2",
+      "gold": {
+        "phone": 1,
+        "name": 1,
+        "email": 1
+      },
+      "predicted": {
+        "email": 1,
+        "phone": 1,
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_contact3",
+      "gold": {
+        "phone": 1,
+        "name": 1,
+        "email": 1
+      },
+      "predicted": {
+        "email": 1,
+        "phone": 1,
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_contact4",
+      "gold": {
+        "phone": 1,
+        "name": 1,
+        "email": 1
+      },
+      "predicted": {
+        "email": 1,
+        "phone": 1,
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_contact5",
+      "gold": {
+        "phone": 1,
+        "name": 1,
+        "email": 1
+      },
+      "predicted": {
+        "email": 1,
+        "phone": 1,
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_director",
+      "gold": {
+        "name": 1,
+        "address": 1
+      },
+      "predicted": {
+        "address": 1,
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_director2",
+      "gold": {
+        "name": 1,
+        "address": 1
+      },
+      "predicted": {
+        "address": 1,
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_director3",
+      "gold": {
+        "name": 1,
+        "address": 1
+      },
+      "predicted": {
+        "address": 1,
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_director4",
+      "gold": {
+        "name": 1,
+        "address": 1
+      },
+      "predicted": {
+        "address": 1,
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_image_pan",
+      "gold": {
+        "name": 2,
+        "dob": 1,
+        "pan": 1
+      },
+      "predicted": {
+        "pan": 1,
+        "dob": 1,
+        "name": 2
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "source_image_aadhaar",
+      "gold": {
+        "aadhaar": 1,
+        "name": 1,
+        "dob": 1,
+        "address": 1
+      },
+      "predicted": {
+        "aadhaar": 1,
+        "dob": 1,
+        "address": 1,
+        "name": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "synthetic_ip",
+      "gold": {
+        "ip": 1
+      },
+      "predicted": {
+        "ip": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "synthetic_ssn",
+      "gold": {
+        "ssn": 1
+      },
+      "predicted": {
+        "ssn": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "synthetic_cc",
+      "gold": {
+        "credit_card": 1
+      },
+      "predicted": {
+        "credit_card": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "synthetic_dob",
+      "gold": {
+        "dob": 1
+      },
+      "predicted": {
+        "dob": 1
+      },
+      "exact_case_match": true
+    },
+    {
+      "case": "negative_order",
+      "gold": {},
+      "predicted": {},
+      "exact_case_match": true
+    },
+    {
+      "case": "negative_date",
+      "gold": {},
+      "predicted": {},
+      "exact_case_match": true
+    },
+    {
+      "case": "negative_amount",
+      "gold": {},
+      "predicted": {},
+      "exact_case_match": true
+    }
+  ]
+}

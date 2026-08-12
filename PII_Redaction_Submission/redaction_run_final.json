@@ -1,0 +1,27 @@
+{
+  "input": "Red Herring Prospectus.docx",
+  "output": "Red_Herring_Prospectus_Final.docx",
+  "paragraphs_changed": 314,
+  "replacement_counts": {
+    "email": 52,
+    "ip": 0,
+    "ssn": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "credit_card": 0,
+    "dob": 0,
+    "phone": 35,
+    "address": 45,
+    "company": 187,
+    "name": 163,
+    "image_redaction": 2
+  },
+  "unique_replacements": {
+    "company": 178,
+    "address": 39,
+    "phone": 21,
+    "name": 33,
+    "email": 26
+  },
+  "note": "SSN, credit-card, and IPv4 recognizers are included even when those types are absent from the supplied prospectus text. The prospectus contains additional PAN/Aadhaar PII in embedded images, so those are also redacted."
+}
